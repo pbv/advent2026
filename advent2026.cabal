@@ -69,3 +69,30 @@ executable aoc02
     hs-source-dirs:   aoc02
     default-language: Haskell2010
     
+executable aoc03
+    import:           warnings
+    main-is:          Main.hs
+    build-depends:    base ^>=4.22.0.0,
+                      containers
+    hs-source-dirs:   aoc03
+    default-language: Haskell2010
+    
+executable aoc04
+    import:           warnings
+    main-is:          Main.hs
+    build-depends:    base ^>=4.22.0.0,
+                      containers,
+                      mtl
+    hs-source-dirs:   aoc04
+    default-language: Haskell2010
+    
+
+executable aoc05
+    import:           warnings
+    main-is:          Main.hs
+    build-depends:    base ^>=4.22.0.0,
+                      containers
+    hs-source-dirs:   aoc05
+    default-language: Haskell2010
+    
+    

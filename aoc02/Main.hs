@@ -4,7 +4,6 @@
 
 module Main where
 
-import Data.Maybe (fromMaybe)
 import Data.List (maximumBy, delete)
 import Data.Function (on)
 
@@ -41,9 +40,12 @@ part2 input = go input 'r'
     go []     _       = 0
     go [x]    current = distance current x
     go xs     current =
-      let (ps,ps') = span (\(x,d) -> d/=6 ) [(x, distance current x) | x<-xs]
-          (m,d) = maximumBy (compare`on`snd) (take 1 ps' ++ ps)
-          xs' = delete m xs
-      in d + go xs' m
+      let 
+        (m,d) = maximumBy (compare`on`snd) [(x,distance current x) | x <- prefix current xs]           
+      in d + go (delete m xs) m
       
 
+-- find the prefix until the first occurence of a character (if it occurs)
+prefix :: Char -> [Char] -> [Char]
+prefix c xs = take 1 xs'' ++ xs'
+  where (xs',xs'') = span (/=c) xs
