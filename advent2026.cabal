@@ -96,3 +96,33 @@ executable aoc05
     default-language: Haskell2010
     
     
+executable aoc06
+    import:           warnings
+    main-is:          Main.hs
+    build-depends:    base ^>=4.22.0.0,
+                      containers
+    hs-source-dirs:   aoc06
+    default-language: Haskell2010
+    
+    
+executable aoc07
+    import:           warnings
+    main-is:          Main.hs
+    other-modules:    GaussJordan
+    build-depends:    base ^>=4.22.0.0,
+                      containers,
+                      QuickCheck
+    hs-source-dirs:   aoc07
+    default-language: Haskell2010
+    
+    
+executable aoc11
+    import:           warnings
+    main-is:          Main.hs
+    build-depends:    base ^>=4.22.0.0,
+                      containers,
+                      mtl
+    hs-source-dirs:   aoc11
+    default-language: Haskell2010
+    
+    
